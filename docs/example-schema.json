@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.3",
+  "info": {"title":"Example only", "version":"1.0"},
+  "paths": {
+    "/draw": {"post": {
+      "requestBody": {"content":{"application/json":{"schema":{
+        "type":"object", "required":["prompt"],
+        "properties":{"prompt":{"type":"string"},"model":{"type":"string"},"seed":{"type":"integer","minimum":0}}
+      }}}},
+      "responses": {"200":{"description":"Image response"}}
+    }}
+  }
+}

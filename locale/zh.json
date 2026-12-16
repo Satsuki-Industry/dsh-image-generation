@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "图像生成",
+    "description": "在「设置 → 图像生成」管理 CPA、OpenAI Images、Gemini、Replicate、fal.ai 或自定义 JSON 接口。对话中可按次指定供应商和模型，生成图片或用最多 5 张参考图编辑。所选服务会收到提示词和参考图，可能计费。导入 Schema 只生成草案。停用后移除工具与预览，保留图片与密钥。"
+  }
+}

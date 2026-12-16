@@ -1,0 +1,7 @@
+- insert:
+    - id: image-generation
+      name: dsh-image-generation
+      config:
+        baseURL: 'http://127.0.0.1:8317/v1'
+        apiKeyEnv: CPA_API_KEY
+        model: gpt-image-2

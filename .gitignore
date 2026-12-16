@@ -1,0 +1,26 @@
+# Dependencies, caches and local packaging output
+node_modules/
+.pnpm-store/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
+
+# Credentials and local environment overrides
+.env
+.env.*
+!.env.example
+credentials.json
+credentials.*.json
+tokens.json
+token.json
+cookies.txt
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Generated media stays local unless explicitly added to docs/
+generated_images/

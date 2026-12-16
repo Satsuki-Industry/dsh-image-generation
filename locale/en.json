@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Image generation",
+    "description": "Choose providers in Settings → Image generation. Ask for an image or edit with up to five references using CPA, OpenAI Images, Gemini, Replicate, fal.ai or custom JSON APIs. The selected provider receives the prompt and images and may charge for requests. Schema imports produce drafts only. Disabling removes the tools and preview, not saved images or keys."
+  }
+}
